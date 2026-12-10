@@ -2,7 +2,7 @@
 
 ## Installation
 
-You can run the same command on a target runing a redpesk OS or in the [SDK container]({% chapter_link sdk-container-doc.overview %}) (development mode).
+You can run the same command on a target running a redpesk OS or in the [SDK container]({% chapter_link sdk-container-doc.overview %}) (development mode).
 
 ```bash
 dnf install afb-libhelpers-devel
@@ -20,4 +20,4 @@ set(PKG_REQUIRED_LIST
 )
 ```
 
-Or you can also use the [FIND_PACKAGE](https://cmake.org/cmake/help/v3.19/command/find_package.html?highlight=find_package)
+Or you can also use [FIND_PACKAGE](https://cmake.org/cmake/help/v3.19/command/find_package.html?highlight=find_package)

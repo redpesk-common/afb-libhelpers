@@ -1,13 +1,11 @@
-WRAP-JSON facility
-==================
+# WRAP-JSON facility
 
-The facility wrap-json is based on the pack/unpack API on the
-library jansson. The two chapters below are copied from the
+The wrap-json facility is based on the pack/unpack API of the
+jansson library. The two chapters below are copied from the
 documentation of jansson library copyrighted by Petri Lehtinen
-(see at end).
+(see at the end).
 
-Building Values
----------------
+## Building Values
 
 This section describes functions that help to create, or *pack*, complex
 JSON values, especially nested objects and arrays. Value building is
@@ -175,8 +173,7 @@ More examples:
     wrap_json_pack(&result, "{s:s*,s:o*,s:O*}", "foo", NULL, "bar", NULL, "baz", NULL);
     wrap_json_pack(&result, "[s*,o*,O*]", NULL, NULL, NULL);
 
-Parsing and Validating Values
------------------------------
+## Parsing and Validating Values
 
 This section describes functions that help to validate complex values
 and extract, or *unpack*, data from them. Like building values
@@ -311,8 +308,7 @@ Examples:
                 "bar", &myint2, &myint3);
     /* myint1, myint2 or myint3 is no touched as "foo" and "bar" don't exist */
 
-Copyright
----------
+## Copyright
 
 Copyright (c) 2009-2016 Petri Lehtinen <petri@digip.org>
 
